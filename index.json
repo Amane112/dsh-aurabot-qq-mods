@@ -4766,7 +4766,7 @@
     {
       "id": "town",
       "name": "蓝汐小镇",
-      "version": "0.10.23",
+      "version": "0.10.37",
       "description": "给她一座有几百个居民的城：七个分区、92 个地点，居民各有作息。她会饿会累，邻居会来敲门、发消息、约她几点见面——答应了就真的会去；主人也能主动约人在某处碰面，给的零用钱真进钱包，她会讲今天真实发生过的事。自带城市，装上即完整；面板可选模型，世界每 10 秒刷新。",
       "category": "social",
       "tags": [
@@ -4787,13 +4787,13 @@
         "plugin-internals"
       ],
       "replacesBuiltin": false,
-      "tag": "town-v0.10.23",
-      "file": "town-v0.10.23.zip",
-      "path": "town-v0.10.23/town-v0.10.23.zip",
-      "size": 716259,
-      "sha256": "4e4a7b78de37262eb3dfd8672ad56cc777f4ca5ab6adecb67931a03575ef0527",
-      "commit": "4665f01033c8d9d7fe3999c8523712b809562b21",
-      "publishedAt": "2026-12-07T01:14:59.115Z"
+      "tag": "town-v0.10.37",
+      "file": "town-v0.10.37.zip",
+      "path": "town-v0.10.37/town-v0.10.37.zip",
+      "size": 730477,
+      "sha256": "8d8ed7b228b56a9180874edb5f51a167857ef9e9e319e839d6e633b38381fb16",
+      "commit": "743813a221d0baace86cfe5e307a114288f0ab98",
+      "publishedAt": "2026-12-16T08:57:45.200Z"
     },
     {
       "id": "travel",
@@ -5266,5 +5266,5 @@
       "reason": "作者主动撤回。"
     }
   ],
-  "generatedAt": "2026-12-14T01:23:31.678Z"
+  "generatedAt": "2026-12-16T08:57:45.200Z"
 }
