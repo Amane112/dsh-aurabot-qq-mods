@@ -942,6 +942,35 @@
       "publishedAt": "2026-11-16T15:45:11.363Z"
     },
     {
+      "id": "config-audit",
+      "name": "配置冲突自检",
+      "version": "1.0.0",
+      "description": "按语义分组比对所有模块配置，找出「同一个时间有多个值」「多个模块抢着主动发消息」这类冲突",
+      "category": "manage",
+      "tags": [
+        "配置",
+        "自检",
+        "冲突"
+      ],
+      "author": "YG",
+      "license": "MIT",
+      "api": 1,
+      "minPluginVersion": "1.2.0",
+      "requires": [],
+      "capabilities": [
+        "plugin-config",
+        "plugin-internals"
+      ],
+      "replacesBuiltin": false,
+      "tag": "config-audit-v1.0.0",
+      "file": "config-audit-v1.0.0.zip",
+      "path": "config-audit-v1.0.0/config-audit-v1.0.0.zip",
+      "size": 12129,
+      "sha256": "147754edcadf96b4ad1a5d0e7a5f1a6816b2d82d0e6f26f35e2ab0654f7e1942",
+      "commit": "9aa43470cd6d66ed05821a1410d80a76b07fc389",
+      "publishedAt": "2026-12-20T06:24:52.381Z"
+    },
+    {
       "id": "consistency-guard",
       "name": "一致感守卫",
       "version": "1.0.0",
@@ -3093,6 +3122,36 @@
       "publishedAt": "2026-12-04T04:32:30.430Z"
     },
     {
+      "id": "persona-edit",
+      "name": "人格自修改",
+      "version": "1.0.0",
+      "description": "让她能改自己的人设并持久保存：用补丁文件叠加在原人格上，原文件不动、可随时撤销、重启不丢",
+      "category": "manage",
+      "tags": [
+        "人格",
+        "自修改",
+        "持久化"
+      ],
+      "author": "YG",
+      "license": "MIT",
+      "api": 1,
+      "minPluginVersion": "1.2.0",
+      "requires": [],
+      "capabilities": [
+        "filesystem",
+        "plugin-config",
+        "plugin-internals"
+      ],
+      "replacesBuiltin": false,
+      "tag": "persona-edit-v1.0.0",
+      "file": "persona-edit-v1.0.0.zip",
+      "path": "persona-edit-v1.0.0/persona-edit-v1.0.0.zip",
+      "size": 13433,
+      "sha256": "ed157bb8fd7f97b0fc8d6d973832d37f261ad19b51f7c228e24fbf895e87e5db",
+      "commit": "9aa43470cd6d66ed05821a1410d80a76b07fc389",
+      "publishedAt": "2026-12-20T06:24:52.381Z"
+    },
+    {
       "id": "persona-lab",
       "name": "人格实验室",
       "version": "0.2.1",
@@ -3438,6 +3497,36 @@
       "sha256": "c6d9e7eeb2ef819a099abed9a03948ba1500930a374fb3b1784a43a44ed529fa",
       "commit": "87b03c9daab1e64d8119b9f6e5b0875f8e31bf31",
       "publishedAt": "2026-11-27T03:01:22.365Z"
+    },
+    {
+      "id": "proactive-fill",
+      "name": "主动补一句",
+      "version": "1.0.0",
+      "description": "目的引擎判沉默后，用更宽的标准再判断一次要不要主动说话；自带冷场判定、间隔、每日上限和安静时段",
+      "category": "social",
+      "tags": [
+        "主动",
+        "搭话",
+        "陪伴"
+      ],
+      "author": "YG",
+      "license": "MIT",
+      "api": 1,
+      "minPluginVersion": "1.2.0",
+      "requires": [],
+      "capabilities": [
+        "filesystem",
+        "plugin-config",
+        "plugin-internals"
+      ],
+      "replacesBuiltin": false,
+      "tag": "proactive-fill-v1.0.0",
+      "file": "proactive-fill-v1.0.0.zip",
+      "path": "proactive-fill-v1.0.0/proactive-fill-v1.0.0.zip",
+      "size": 16665,
+      "sha256": "55060b6f819c6a99a11f9125ce15de638628498bf3da278c1a1651214bbd0b7a",
+      "commit": "9aa43470cd6d66ed05821a1410d80a76b07fc389",
+      "publishedAt": "2026-12-20T06:24:52.381Z"
     },
     {
       "id": "prompt-forge",
@@ -4326,6 +4415,36 @@
       "sha256": "7b8fd73d291270b9e8c074b75f6d2e0fc864b3de2fbd855ab0679023de163e45",
       "commit": "8f6ee3c01e03e6ca92291ba7c57ecd3b42a7ece1",
       "publishedAt": "2026-11-25T14:35:21.423Z"
+    },
+    {
+      "id": "sleep-wake",
+      "name": "睡眠唤醒",
+      "version": "1.0.0",
+      "description": "她睡着时主人找她，按紧急度判断该不该叫醒；叫醒后告诉她是谁找了、说了什么；醒来主动提漏掉的消息",
+      "category": "social",
+      "tags": [
+        "睡眠",
+        "唤醒",
+        "作息"
+      ],
+      "author": "YG",
+      "license": "MIT",
+      "api": 1,
+      "minPluginVersion": "1.2.0",
+      "requires": [],
+      "capabilities": [
+        "filesystem",
+        "plugin-config",
+        "plugin-internals"
+      ],
+      "replacesBuiltin": false,
+      "tag": "sleep-wake-v1.0.0",
+      "file": "sleep-wake-v1.0.0.zip",
+      "path": "sleep-wake-v1.0.0/sleep-wake-v1.0.0.zip",
+      "size": 14104,
+      "sha256": "4e7fc6c38c8dbd9385c5e7aefb4327a18396cebcd286e76662f039463c14c0c8",
+      "commit": "9aa43470cd6d66ed05821a1410d80a76b07fc389",
+      "publishedAt": "2026-12-20T06:24:52.381Z"
     },
     {
       "id": "slop",
@@ -5266,5 +5385,5 @@
       "reason": "作者主动撤回。"
     }
   ],
-  "generatedAt": "2026-12-20T06:23:32.577Z"
+  "generatedAt": "2026-12-20T06:24:52.381Z"
 }
