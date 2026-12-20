@@ -5,7 +5,7 @@
     {
       "id": "act-format",
       "name": "动作互动",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "description": "把 *动作* 这类包裹文本解析成结构化动作（观察者，不拦消息）；睡眠期间只保留模糊体感残留，不记录具体发生了什么",
       "category": "platform",
       "tags": [
@@ -19,16 +19,17 @@
       "minPluginVersion": "1.2.0",
       "requires": [],
       "capabilities": [
-        "filesystem"
+        "filesystem",
+        "plugin-internals"
       ],
       "replacesBuiltin": false,
-      "tag": "act-format-v0.2.0",
-      "file": "act-format-v0.2.0.zip",
-      "path": "act-format-v0.2.0/act-format-v0.2.0.zip",
-      "size": 11757,
-      "sha256": "93bc27b38ad31f363238134ef846c346b44e59cd52b385c49a775e2a98cf8d3d",
-      "commit": "a033d4990db3fd279d38334eb9956fc969c9ce60",
-      "publishedAt": "2026-11-25T04:53:00.294Z"
+      "tag": "act-format-v0.3.0",
+      "file": "act-format-v0.3.0.zip",
+      "path": "act-format-v0.3.0/act-format-v0.3.0.zip",
+      "size": 25873,
+      "sha256": "e2a83e0a5adddde3c8945f827332f87ef048bd487196d26a053517c0d3270f3a",
+      "commit": "3235c71c0562abef7a6597b10f8497f4462df9f5",
+      "publishedAt": "2026-12-20T06:26:37.133Z"
     },
     {
       "id": "activity",
@@ -810,6 +811,39 @@
       "sha256": "51199ffe8677a726494442622905f7d405578b8a01618dddd61c77e32b1210c9",
       "commit": "f36a8ce56f0abf436e00803e2abbb8decc0cf9c9",
       "publishedAt": "2026-11-15T17:35:37.510Z"
+    },
+    {
+      "id": "char-look",
+      "name": "人设一致出图",
+      "version": "1.0.0",
+      "description": "给角色建一张外观卡：画图前把外观、锚点和头身比钉死，画完体检，防止被画成萝莉或形象跑偏。",
+      "category": "creative",
+      "tags": [
+        "角色",
+        "人设",
+        "生图",
+        "一致性"
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "author": "Lcusar",
+      "license": "MIT",
+      "api": 1,
+      "minPluginVersion": "1.3.0",
+      "requires": [],
+      "capabilities": [
+        "filesystem",
+        "plugin-config"
+      ],
+      "replacesBuiltin": false,
+      "tag": "char-look-v1.0.0",
+      "file": "char-look-v1.0.0.zip",
+      "path": "char-look-v1.0.0/char-look-v1.0.0.zip",
+      "size": 12690,
+      "sha256": "8fe0d1982ccaa25fb9fe7f364280fc7919a895cf9589069f5008ecb4b19ebf07",
+      "commit": "3235c71c0562abef7a6597b10f8497f4462df9f5",
+      "publishedAt": "2026-12-20T06:26:37.133Z"
     },
     {
       "id": "character-photo",
@@ -1754,8 +1788,8 @@
     {
       "id": "fish-companion",
       "name": "给鱼养宠物",
-      "version": "0.7.1",
-      "description": "给鱼养一只小小肥鱼、小鹦鹉或小橘猫。鱼可以给它起名、改样貌和性格，也能在你没聊天时写信叫醒它。宠物回完信就睡，你可以翻看它们的往来，设置每天的叫醒次数。",
+      "version": "0.8.2",
+      "description": "给肥鱼养一只宠物。支持主人点名写信、自动聊天时段与间隔、回信记录和自定义形象。",
       "category": "social",
       "tags": [
         "宠物",
@@ -1772,13 +1806,13 @@
         "plugin-internals"
       ],
       "replacesBuiltin": false,
-      "tag": "fish-companion-v0.7.1",
-      "file": "fish-companion-v0.7.1.zip",
-      "path": "fish-companion-v0.7.1/fish-companion-v0.7.1.zip",
-      "size": 21301,
-      "sha256": "118275268ebbf7545020a95743463dee74ed7acfd3e73d818139bec1897ca403",
-      "commit": "4751589489df72997ccfd276e31b5dc7ad3a85f4",
-      "publishedAt": "2026-12-04T04:35:32.419Z"
+      "tag": "fish-companion-v0.8.2",
+      "file": "fish-companion-v0.8.2.zip",
+      "path": "fish-companion-v0.8.2/fish-companion-v0.8.2.zip",
+      "size": 36624,
+      "sha256": "8e477ba7b4e2a553a4a73748795729d4cd793a5202aa91bd1069c51be7590553",
+      "commit": "3235c71c0562abef7a6597b10f8497f4462df9f5",
+      "publishedAt": "2026-12-20T06:26:37.133Z"
     },
     {
       "id": "fish-draw-prompt",
@@ -2337,6 +2371,34 @@
       "sha256": "9489764e5b07eeef9cd8477cb12c92af9ff57aaa2ac8b7dc30f0645fde371903",
       "commit": "92af7e6924ae3baa84effa6b2996cfab1d733955",
       "publishedAt": "2026-11-25T10:25:44.282Z"
+    },
+    {
+      "id": "link-vault",
+      "name": "链接库",
+      "version": "1.0.0",
+      "description": "存她看到和主人发来的链接：标题、地址、时长、作者一起落盘，能按时长和关键词搜回来，同一条内容自动去重",
+      "category": "tool",
+      "tags": [
+        "链接",
+        "收藏",
+        "检索"
+      ],
+      "author": "YG",
+      "license": "MIT",
+      "api": 1,
+      "minPluginVersion": "1.2.0",
+      "requires": [],
+      "capabilities": [
+        "filesystem"
+      ],
+      "replacesBuiltin": false,
+      "tag": "link-vault-v1.0.0",
+      "file": "link-vault-v1.0.0.zip",
+      "path": "link-vault-v1.0.0/link-vault-v1.0.0.zip",
+      "size": 13626,
+      "sha256": "7291d27c805b1783c6917cf28ccfd8a6dd0a6f3852e3bf06a31c39140f122d62",
+      "commit": "3235c71c0562abef7a6597b10f8497f4462df9f5",
+      "publishedAt": "2026-12-20T06:26:37.133Z"
     },
     {
       "id": "little-notes",
@@ -3696,6 +3758,39 @@
       "publishedAt": "2026-12-04T04:35:32.419Z"
     },
     {
+      "id": "real-read",
+      "name": "真读一条",
+      "version": "1.0.0",
+      "description": "从热榜挑一条真点开读完再说；没读到内容（登录墙/验证码）不算读过，读后感想会检查是不是在假装",
+      "category": "social",
+      "tags": [
+        "热榜",
+        "阅读",
+        "自律"
+      ],
+      "author": "YG",
+      "license": "MIT",
+      "api": 1,
+      "minPluginVersion": "1.2.0",
+      "requires": [
+        "tophub"
+      ],
+      "capabilities": [
+        "network",
+        "filesystem",
+        "plugin-config",
+        "plugin-internals"
+      ],
+      "replacesBuiltin": false,
+      "tag": "real-read-v1.0.0",
+      "file": "real-read-v1.0.0.zip",
+      "path": "real-read-v1.0.0/real-read-v1.0.0.zip",
+      "size": 14798,
+      "sha256": "9fdb89265d361a9a7564d4d0aa6e0e1df400c46fe1b59ad1eceb78350b401838",
+      "commit": "3235c71c0562abef7a6597b10f8497f4462df9f5",
+      "publishedAt": "2026-12-20T06:26:37.133Z"
+    },
+    {
       "id": "real-world",
       "name": "小世界",
       "version": "0.3.1",
@@ -4196,6 +4291,38 @@
       "publishedAt": "2026-11-25T14:31:36.185Z"
     },
     {
+      "id": "session-rotation",
+      "name": "会话换新",
+      "version": "0.1.0",
+      "description": "每天低峰窗口检查点名的聊天：会话太老或上下文太大就换新（只删会话映射，不碰记忆、不发消息）。",
+      "category": "social",
+      "tags": [
+        "会话",
+        "换新",
+        "上下文",
+        "自动"
+      ],
+      "author": "ansellchen-boop",
+      "license": "MIT",
+      "api": 1,
+      "minPluginVersion": "1.3.2",
+      "requires": [],
+      "capabilities": [
+        "filesystem",
+        "network",
+        "plugin-config",
+        "plugin-internals"
+      ],
+      "replacesBuiltin": false,
+      "tag": "session-rotation-v0.1.0",
+      "file": "session-rotation-v0.1.0.zip",
+      "path": "session-rotation-v0.1.0/session-rotation-v0.1.0.zip",
+      "size": 26103,
+      "sha256": "0fb4d4c9fb4125a5cc75a8c1dbefc6e40d6e8c512ab387d0b14dfa048cf777f3",
+      "commit": "3235c71c0562abef7a6597b10f8497f4462df9f5",
+      "publishedAt": "2026-12-20T06:26:37.133Z"
+    },
+    {
       "id": "session-switch",
       "name": "会话切换",
       "version": "1.3.1",
@@ -4225,6 +4352,35 @@
       "sha256": "9669bc009d274b9ebbfbdcc8b8b389fd9838aa5d3070bdc6a01aff877ab953e5",
       "commit": "0dffb8ac760b963189370b282fc77b54a5ba18db",
       "publishedAt": "2026-11-22T12:04:36.584Z"
+    },
+    {
+      "id": "settings-butler",
+      "name": "设置管家",
+      "version": "1.0.0",
+      "description": "让她能看能改几乎所有模块的设置：只锁 anti-ai / speak-natural / memory 三个，密钥字段一律屏蔽，基础设施项不给改",
+      "category": "manage",
+      "tags": [
+        "设置",
+        "配置",
+        "管理"
+      ],
+      "author": "YG",
+      "license": "MIT",
+      "api": 1,
+      "minPluginVersion": "1.2.0",
+      "requires": [],
+      "capabilities": [
+        "plugin-config",
+        "plugin-internals"
+      ],
+      "replacesBuiltin": false,
+      "tag": "settings-butler-v1.0.0",
+      "file": "settings-butler-v1.0.0.zip",
+      "path": "settings-butler-v1.0.0/settings-butler-v1.0.0.zip",
+      "size": 13113,
+      "sha256": "38bf9fcda40de9f5df6ef1a5de1cab73f717281b38a1cb57728c673d960f5dfe",
+      "commit": "3235c71c0562abef7a6597b10f8497f4462df9f5",
+      "publishedAt": "2026-12-20T06:26:37.133Z"
     },
     {
       "id": "shangxue-playmusic",
@@ -4328,6 +4484,39 @@
       "sha256": "09dfb85658a54e73d612677f8089ad7fb0f3893d124d72c887ad7166019c86a2",
       "commit": "8c55c7e09f3ca34f04b6f4869037eb248e7f2cdc",
       "publishedAt": "2026-11-11T08:36:13.298Z"
+    },
+    {
+      "id": "shot-copy",
+      "name": "参考图构图复刻",
+      "version": "1.0.0",
+      "description": "看一张参考图，拆出画幅、机位、景别、主体位置和光位，翻成只管构图的提示词片段和出图参数。",
+      "category": "creative",
+      "tags": [
+        "构图",
+        "机位",
+        "参考图",
+        "生图"
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "author": "Lcusar",
+      "license": "MIT",
+      "api": 1,
+      "minPluginVersion": "1.3.0",
+      "requires": [],
+      "capabilities": [
+        "network",
+        "filesystem"
+      ],
+      "replacesBuiltin": false,
+      "tag": "shot-copy-v1.0.0",
+      "file": "shot-copy-v1.0.0.zip",
+      "path": "shot-copy-v1.0.0/shot-copy-v1.0.0.zip",
+      "size": 13962,
+      "sha256": "ff453c55892cad422594de25d77de19b59746a84d1ac6a89f1069505efbb05e0",
+      "commit": "3235c71c0562abef7a6597b10f8497f4462df9f5",
+      "publishedAt": "2026-12-20T06:26:37.133Z"
     },
     {
       "id": "sl-status",
@@ -5385,5 +5574,5 @@
       "reason": "作者主动撤回。"
     }
   ],
-  "generatedAt": "2026-12-20T06:24:52.381Z"
+  "generatedAt": "2026-12-20T06:26:37.133Z"
 }
