@@ -4293,8 +4293,8 @@
     {
       "id": "session-rotation",
       "name": "会话换新",
-      "version": "0.1.0",
-      "description": "每天低峰窗口检查点名的聊天：会话太老或上下文太大就换新（只删会话映射，不碰记忆、不发消息）。",
+      "version": "0.2.2",
+      "description": "每天低峰窗口检查点名的聊天或后台会话：会话太老或上下文太大就换新（只删会话映射，不碰记忆、不发消息）。",
       "category": "social",
       "tags": [
         "会话",
@@ -4314,13 +4314,13 @@
         "plugin-internals"
       ],
       "replacesBuiltin": false,
-      "tag": "session-rotation-v0.1.0",
-      "file": "session-rotation-v0.1.0.zip",
-      "path": "session-rotation-v0.1.0/session-rotation-v0.1.0.zip",
-      "size": 26103,
-      "sha256": "0fb4d4c9fb4125a5cc75a8c1dbefc6e40d6e8c512ab387d0b14dfa048cf777f3",
-      "commit": "3235c71c0562abef7a6597b10f8497f4462df9f5",
-      "publishedAt": "2026-12-20T06:26:37.133Z"
+      "tag": "session-rotation-v0.2.2",
+      "file": "session-rotation-v0.2.2.zip",
+      "path": "session-rotation-v0.2.2/session-rotation-v0.2.2.zip",
+      "size": 34873,
+      "sha256": "0258abaec60c6c48a419a968e0d477faecddef39006da514f2e06b7f51496a3b",
+      "commit": "fa5ad60f1e38df0e77a53a5f3055ab859c5a2d6e",
+      "publishedAt": "2026-12-20T15:13:15.771Z"
     },
     {
       "id": "session-switch",
@@ -5574,5 +5574,5 @@
       "reason": "作者主动撤回。"
     }
   ],
-  "generatedAt": "2026-12-20T13:06:14.814Z"
+  "generatedAt": "2026-12-20T15:13:15.771Z"
 }
