@@ -1688,8 +1688,8 @@
     {
       "id": "family-tasks",
       "name": "家人代办",
-      "version": "1.0.0",
-      "description": "在不改变私聊权限的情况下，把设置的家人 QQ 吩咐给大肥鱼的任务转交给主人私聊来做。主人点头后，做完向家人 QQ 反馈结果。",
+      "version": "1.1.0",
+      "description": "在不改变私聊权限的情况下，把设置的家人 QQ 吩咐给大肥鱼的任务转交给主人私聊来做。主人点头后，做完向家人 QQ 反馈结果。带本地技术日志，重复活干之前能先过一遍口径和坑。",
       "category": "manage",
       "tags": [
         "家人",
@@ -1711,13 +1711,13 @@
         "plugin-internals"
       ],
       "replacesBuiltin": false,
-      "tag": "family-tasks-v1.0.0",
-      "file": "family-tasks-v1.0.0.zip",
-      "path": "family-tasks-v1.0.0/family-tasks-v1.0.0.zip",
-      "size": 18468,
-      "sha256": "fa053cbec61d00dee1559cc88c209f0ef5535dab2058f9161b23264b4550bef0",
-      "commit": "f1c605df17adc53b6453902ac65c35cdbb213def",
-      "publishedAt": "2026-12-20T06:23:32.577Z"
+      "tag": "family-tasks-v1.1.0",
+      "file": "family-tasks-v1.1.0.zip",
+      "path": "family-tasks-v1.1.0/family-tasks-v1.1.0.zip",
+      "size": 20532,
+      "sha256": "c865787b06b25572791d75e0e68749ab07c59c097f874c8656c06d529c1a0518",
+      "commit": "1af46ff1948ec166a19fb1559a12438da5528385",
+      "publishedAt": "2026-12-20T13:04:36.611Z"
     },
     {
       "id": "feed",
@@ -5574,5 +5574,5 @@
       "reason": "作者主动撤回。"
     }
   ],
-  "generatedAt": "2026-12-20T06:28:01.400Z"
+  "generatedAt": "2026-12-20T13:04:36.611Z"
 }
