@@ -1,7 +1,10 @@
 // world-link 入口冒烟自测：用假 api 跑 setup，校验元数据一致、路由/工具/设置注册齐全。
 // 不联网：WorldLink 连接在后台异步失败，用例只看同步注册出来的东西。
+// setup() 会真的建 WorldLink 去连 ws://127.0.0.1:1，失败后用 setTimeout 退避重连；
+// 每条用例结束都要跑一遍模块注册的卸载钩子把连接和重连定时器清掉，
+// 否则残留定时器会让测试进程不退出（Node 22.24 起 CI 会一直卡住，见 dsh-aurabot#786）。
 
-import { test } from 'node:test'
+import { test, afterEach } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
@@ -10,6 +13,23 @@ import { fileURLToPath } from 'node:url'
 const MOD = fileURLToPath(new URL('..', import.meta.url))
 const mod = await import('../index.mjs')
 const meta = JSON.parse(readFileSync(join(MOD, 'module.json'), 'utf8'))
+
+// 本条用例里 setup 过的模块：卸载钩子 + setup 返回的实例，afterEach 统一清理。
+const live = []
+afterEach(() => {
+  while (live.length) {
+    const { hooks, inst } = live.pop()
+    for (const fn of hooks.onDispose) fn()
+    inst?.dispose?.()
+  }
+})
+
+function setupMod(preset) {
+  const made = makeApi(preset)
+  const inst = mod.default.setup(made.api)
+  live.push({ hooks: made.hooks, inst })
+  return made
+}
 
 function makeApi(preset = {}) {
   const routes = {}
@@ -41,8 +61,7 @@ test('元数据一致：入口的 id/version/api 与 module.json 相同', () => 
 })
 
 test('setup 注册状态/重连/断连/思考路由，以及两个世界工具', () => {
-  const { api, routes, toolFns } = makeApi()
-  mod.default.setup(api)
+  const { routes, toolFns } = setupMod()
 
   for (const p of ['/status', '/reconnect', '/disconnect', '/think']) {
     assert.ok(routes[p], `缺路由 ${p}`)
@@ -54,8 +73,7 @@ test('setup 注册状态/重连/断连/思考路由，以及两个世界工具',
 })
 
 test('未连上世界时 world_look 回未连上提示，不抛错', async () => {
-  const { api, toolFns } = makeApi()
-  mod.default.setup(api)
+  const { toolFns } = setupMod()
   const tools = toolFns.flatMap((fn) => fn({ chat: { kind: 'private' } }) || [])
   const look = tools.find((t) => t.name === 'world_look')
   const res = await look.execute({})
@@ -71,8 +89,7 @@ test('设置项覆盖连接、自主活动、思考间隔与记忆开关', () =>
 })
 
 test('注册了定时守护、上下文注入、规则与卸载清理钩子', () => {
-  const { api, hooks } = makeApi()
-  mod.default.setup(api)
+  const { hooks } = setupMod()
   assert.ok(hooks.every.length >= 2, '应注册连接守护与自主决策两个定时')
   assert.ok(hooks.context.length === 1)
   assert.ok(hooks.rule.length === 1)
