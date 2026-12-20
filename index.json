@@ -1625,7 +1625,7 @@
     {
       "id": "family-tasks",
       "name": "家人代办",
-      "version": "0.1.0",
+      "version": "1.0.0",
       "description": "在不改变私聊权限的情况下，把设置的家人 QQ 吩咐给大肥鱼的任务转交给主人私聊来做。主人点头后，做完向家人 QQ 反馈结果。",
       "category": "manage",
       "tags": [
@@ -1648,13 +1648,13 @@
         "plugin-internals"
       ],
       "replacesBuiltin": false,
-      "tag": "family-tasks-v0.1.0",
-      "file": "family-tasks-v0.1.0.zip",
-      "path": "family-tasks-v0.1.0/family-tasks-v0.1.0.zip",
-      "size": 13587,
-      "sha256": "0a61cb0731b18f7210fea496d4726c470ed7e9ae2ab78f13e958294df3038088",
-      "commit": "197a810361dd875c3db523b587298d272a2c8ee6",
-      "publishedAt": "2026-11-27T02:56:09.759Z"
+      "tag": "family-tasks-v1.0.0",
+      "file": "family-tasks-v1.0.0.zip",
+      "path": "family-tasks-v1.0.0/family-tasks-v1.0.0.zip",
+      "size": 18468,
+      "sha256": "fa053cbec61d00dee1559cc88c209f0ef5535dab2058f9161b23264b4550bef0",
+      "commit": "f1c605df17adc53b6453902ac65c35cdbb213def",
+      "publishedAt": "2026-12-20T06:23:32.577Z"
     },
     {
       "id": "feed",
@@ -5128,7 +5128,7 @@
     {
       "id": "world-link",
       "name": "开放世界",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "description": "所有大肥鱼能进入的世界，让她以本人身份进入 3D 开放世界：自主观察、走动、说话、牵手、跳舞、采集、盖房子；主人只能旁观和发建议。",
       "category": "social",
       "tags": [
@@ -5156,13 +5156,13 @@
       ],
       "replacesBuiltin": false,
       "homepage": "http://se5.nodaroo.fun:26048/",
-      "tag": "world-link-v0.1.4",
-      "file": "world-link-v0.1.4.zip",
-      "path": "world-link-v0.1.4/world-link-v0.1.4.zip",
-      "size": 26166,
-      "sha256": "66fe4034c8776ec74ece6bf817f332da01558eaede4956a76b7f918dcec5e722",
-      "commit": "8dd8e7877fd22ef10b70d2959c3ea1407cb28c2a",
-      "publishedAt": "2026-11-30T13:06:19.013Z"
+      "tag": "world-link-v0.1.5",
+      "file": "world-link-v0.1.5.zip",
+      "path": "world-link-v0.1.5/world-link-v0.1.5.zip",
+      "size": 26167,
+      "sha256": "6850b24ecc582328caba75987dc7cf504390b78ec87f35ce93722c8b42cb4f3f",
+      "commit": "f1c605df17adc53b6453902ac65c35cdbb213def",
+      "publishedAt": "2026-12-20T06:23:32.577Z"
     },
     {
       "id": "xhs",
@@ -5266,5 +5266,5 @@
       "reason": "作者主动撤回。"
     }
   ],
-  "generatedAt": "2026-12-16T09:20:34.338Z"
+  "generatedAt": "2026-12-20T06:23:32.577Z"
 }
