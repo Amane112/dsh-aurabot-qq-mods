@@ -1688,7 +1688,7 @@
     {
       "id": "family-tasks",
       "name": "家人代办",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "description": "在不改变私聊权限的情况下，把设置的家人 QQ 吩咐给大肥鱼的任务转交给主人私聊来做。主人点头后，做完向家人 QQ 反馈结果。带本地技术日志，重复活干之前能先过一遍口径和坑。",
       "category": "manage",
       "tags": [
@@ -1711,13 +1711,13 @@
         "plugin-internals"
       ],
       "replacesBuiltin": false,
-      "tag": "family-tasks-v1.1.0",
-      "file": "family-tasks-v1.1.0.zip",
-      "path": "family-tasks-v1.1.0/family-tasks-v1.1.0.zip",
-      "size": 20532,
-      "sha256": "c865787b06b25572791d75e0e68749ab07c59c097f874c8656c06d529c1a0518",
-      "commit": "1af46ff1948ec166a19fb1559a12438da5528385",
-      "publishedAt": "2026-12-20T13:04:36.611Z"
+      "tag": "family-tasks-v1.2.0",
+      "file": "family-tasks-v1.2.0.zip",
+      "path": "family-tasks-v1.2.0/family-tasks-v1.2.0.zip",
+      "size": 20679,
+      "sha256": "3fc19a34bf2e0d291da631eb30735412346fc5015e38f103c739578f6c5d949f",
+      "commit": "843156c4aec9d6ca0253128c65b13cd6b1cea0ea",
+      "publishedAt": "2026-12-22T03:59:21.750Z"
     },
     {
       "id": "feed",
@@ -2625,8 +2625,8 @@
     {
       "id": "memory-grade",
       "name": "记忆总库",
-      "version": "3.1.1",
-      "description": "3.0：运行记忆以 aurabot 插件库为准，本模块的库降级为备份/回收站。存记忆、判密级、贴标签、算时效，写库前自动盖章；过期只标「当时」。带「实时大脑」：各会话刚发生的事实时记下、每条盖密级，跨会话按密级兜底。每 30 分钟把插件库新记忆镜像进备份库（只增不删）；面板「找回」能把误删/误遗忘的写回插件库，「遗忘预览」列出快淡忘的（估算）并可一键保住。召回时机密片段贴闭口提醒，发送时按密级+真名/QQ 兜底拦截（软硬结合）。带记忆库面板（翻页/搜/改）、记忆体检（只补密级空位，不覆盖插件已盖的章）。东西全在自己机器上，不联网、不外传。3.1.0：适配 V2（database.sqlite/bot_memory），V1/V2 双兼容。3.1.1：修 V1 下镜像同步空转（同步分支没读插件 items 表），备份库能正常跟上插件库。兼容 aurabot 1.2.0 及以上。",
+      "version": "3.1.2",
+      "description": "3.0：运行记忆以 aurabot 插件库为准，本模块的库降级为备份/回收站。存记忆、判密级、贴标签、算时效，写库前自动盖章；过期只标「当时」。带「实时大脑」：各会话刚发生的事实时记下、每条盖密级，跨会话按密级兜底。每 30 分钟把插件库新记忆镜像进备份库（只增不删）；面板「找回」能把误删/误遗忘的写回插件库，「遗忘预览」列出快淡忘的（估算）并可一键保住。召回时机密片段贴闭口提醒，发送时按密级+真名/QQ 兜底拦截（软硬结合）。带记忆库面板（翻页/搜/改）、记忆体检（只补密级空位，不覆盖插件已盖的章）。东西全在自己机器上，不联网、不外传。3.1.0：适配 V2（database.sqlite/bot_memory），V1/V2 双兼容。3.1.1：修 V1 下镜像同步空转（同步分支没读插件 items 表），备份库能正常跟上插件库。兼容 aurabot 1.2.0 及以上。 3.1.2：补 B 站动态前缀到时效判定（DID_RECORD），动态不再误判过期。",
       "category": "manage",
       "tags": [
         "记忆",
@@ -2648,13 +2648,13 @@
         "plugin-internals"
       ],
       "replacesBuiltin": false,
-      "tag": "memory-grade-v3.1.1",
-      "file": "memory-grade-v3.1.1.zip",
-      "path": "memory-grade-v3.1.1/memory-grade-v3.1.1.zip",
-      "size": 117368,
-      "sha256": "ed145f924ba5e7a0ef3593dc21d8874e097aa3be52c4ac6fe4a68c22d10c992a",
-      "commit": "2befa64c1ed5972205662cc6118c6d349bd23e7d",
-      "publishedAt": "2026-12-21T03:55:38.774Z"
+      "tag": "memory-grade-v3.1.2",
+      "file": "memory-grade-v3.1.2.zip",
+      "path": "memory-grade-v3.1.2/memory-grade-v3.1.2.zip",
+      "size": 117446,
+      "sha256": "a07c70ce97bb69fd23cb89c828894be3283af7dc8fd3de1262ee59a5118907cd",
+      "commit": "843156c4aec9d6ca0253128c65b13cd6b1cea0ea",
+      "publishedAt": "2026-12-22T03:59:21.750Z"
     },
     {
       "id": "mentions-catchup",
@@ -5574,5 +5574,5 @@
       "reason": "作者主动撤回。"
     }
   ],
-  "generatedAt": "2026-12-21T03:55:38.774Z"
+  "generatedAt": "2026-12-22T03:59:21.750Z"
 }
